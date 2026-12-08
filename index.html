@@ -91,7 +91,7 @@ var ITEMS={
   'farol':{src:'farol-qa/index.html',title:'Farol QA Manutenção – Vidro'}
 };
 var DEFAULT='compromisso-gf';
-var MESES=/*MESES*/{"atual": {"id": "2026-11", "nome": "Novembro/2026", "nota": ""}, "fechados": [{"id": "2026-10", "nome": "Outubro/2026", "nota": "fechamento · leitura de 03/11"}]}/*FIM*/;
+var MESES=/*MESES*/{"atual": {"id": "2026-12", "nome": "Dezembro/2026", "nota": ""}, "fechados": [{"id": "2026-11", "nome": "Novembro/2026", "nota": "fechamento · leitura de 07/12"}, {"id": "2026-10", "nome": "Outubro/2026", "nota": "fechamento · leitura de 03/11"}]}/*FIM*/;
 var DIRS={'compromisso-gf':'compromisso-gf','tecnicos':'tecnicos','operador':'operador-relatando','farol':'farol-qa'};
 var mes=MESES.atual.id;
 function mesInfo(m){if(m===MESES.atual.id)return MESES.atual;for(var i=0;i<MESES.fechados.length;i++){if(MESES.fechados[i].id===m)return MESES.fechados[i]}return null}
