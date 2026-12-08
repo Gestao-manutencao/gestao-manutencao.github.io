@@ -183,7 +183,7 @@ footer{margin-top:32px;font-size:12px;color:var(--ink3)}
    DADOS — atualizar este bloco a cada rodada de coleta
    ============================================================ */
 const DATA = {
-  ref: "07/12/2026", refRcm: "07/12",
+  ref: "08/12/2026", refRcm: "08/12",
   periodo: "H2",
   linhas: {
     // grupo: Retornáveis / One Way / Outras
@@ -192,7 +192,7 @@ const DATA = {
     L511:{g:"One Way"}, L512:{g:"One Way"}, L514:{g:"One Way"}, L541:{g:"One Way"}, L561:{g:"One Way"}, L562:{g:"One Way"},
     L527:{g:"Outras"}, L528:{g:"Outras"}, CIP:{g:"Outras"}
   },
-  // Saúde do planejamento — BI Confiabilidade SAZ > Saúde do Planejamento (visão gerencial, Packaging, nov/26)
+  // Saúde do planejamento — BI Confiabilidade SAZ > Saúde do Planejamento (visão gerencial, Packaging, dez/26)
   sp: {
     cols:[
       {k:"ope",  n:"% OPE relatando anomalia", op:">=", m:70, u:"%"},
@@ -206,52 +206,52 @@ const DATA = {
       {k:"col",  n:"% Coletas preditivas",     op:">=", m:90, u:"%"},
       {k:"rdp",  n:"% Exec. RDP",              op:">=", m:90, u:"%"}
     ],
-    planta:[78.4, 75.9, 97.4, 1.0, 19.8, 84.3, 48.4, 97.7, 96.8, 100.0],
+    planta:[39.6, 6.3, 97.6, 1.2, 21.8, 14.6, 0.6, 96.7, 97.4, 18.2],
     linhas:{
-      L501:[69.2, 84.6, 98.0, 0.9, 33.8, 84.1, 60.9, 100.0, 90.0, 100.0],
-      L503:[33.3, 87.5, 97.7, 2.5, 16.8, 49.7, 12.5, 100.0, 98.4, 100.0],
-      L505:[75.6, 64.3, 97.4, 1.5, 9.5, 81.2, 80.0, 94.1, 96.2, 100.0],
-      L506:[64.1, 72.7, 98.3, 1.4, 17.8, 86.8, 41.2, 100.0, 100.0, null],
-      L511:[77.4, 86.7, 96.0, 0.9, 16.3, 83.7, 33.3, 100.0, 100.0, 100.0],
-      L512:[75.0, 71.4, 96.2, 0.9, 12.7, 82.6, 25.0, 75.0, 94.2, 100.0],
-      L514:[92.6, 70.6, 97.6, 0.5, 18.7, 89.6, 0.0, 100.0, 100.0, null],
-      L521:[78.6, 87.5, 97.0, 0.5, 37.4, 78.6, 0.0, 100.0, 100.0, 100.0],
-      L527:[80.6, 78.6, 97.8, 0.7, 9.6, 92.8, 50.0, null, 100.0, 100.0],
-      L528:[76.9, 87.5, 98.1, 1.8, 14.6, 84.8, 0.0, 100.0, null, null],
-      L541:[40.6, 72.5, 96.2, 0.5, 19.1, 91.8, 58.8, 100.0, 97.9, 100.0],
-      L542:[80.0, 72.2, 98.5, 0.7, 21.4, 92.3, 84.6, 100.0, 98.3, 100.0],
-      L543:[null, null, 98.6, 0.3, 50.7, 96.7, 33.3, null, null, null],
-      L561:[79.2, 80.0, 97.6, 1.0, 12.1, 85.9, 0.0, 100.0, 100.0, 100.0],
-      L562:[78.6, 75.0, 96.4, 0.5, 7.8, 92.0, 100.0, 100.0, 100.0, null],
-      CIP:[null, null, 92.9, 1.3, 22.5, 97.7, null, 100.0, null, null]
+      L501:[41.5, 7.7, 98.3, 0.3, 25.5, 7.1, 0.0, 100.0, 90.0, null],
+      L503:[100.0, 0.0, 99.1, 0.3, 24.2, 6.8, 0.0, 100.0, 98.4, 0.0],
+      L505:[35.6, 0.0, 96.2, 0.1, 7.8, 18.5, 0.0, 85.7, 96.2, 100.0],
+      L506:[39.5, 8.7, 99.4, 0.1, 31.9, 20.6, 3.7, null, 100.0, null],
+      L511:[44.8, 6.3, 95.7, 0.5, 13.8, 21.9, 0.0, 100.0, 100.0, null],
+      L512:[40.0, 9.5, 97.6, 1.7, 25.7, 17.1, 0.0, 100.0, 100.0, 0.0],
+      L514:[35.7, 0.0, 98.0, 2.1, 23.5, 18.5, 0.0, 100.0, 100.0, null],
+      L521:[35.7, 0.0, 97.5, 0.7, 50.0, 4.7, 0.0, null, 100.0, null],
+      L527:[41.9, 23.1, 97.6, 5.5, 19.0, 15.6, 0.0, 100.0, 100.0, 0.0],
+      L528:[50.0, 25.0, 98.0, 0.4, 56.5, 15.0, null, null, null, null],
+      L541:[15.6, 7.5, 96.3, 0.0, 3.8, 37.4, 0.0, 100.0, 100.0, 0.0],
+      L542:[28.1, 0.0, 98.4, 0.0, 4.0, 9.3, 0.0, 100.0, 98.3, 0.0],
+      L543:[null, null, 98.0, 0.8, 28.9, 31.4, 0.0, null, null, null],
+      L561:[20.0, 0.0, 98.2, 1.8, 30.4, 4.1, 0.0, 100.0, 100.0, 50.0],
+      L562:[32.1, 0.0, 93.9, 0.3, 60.0, 4.7, 0.0, 100.0, 100.0, 0.0],
+      CIP:[null, null, 93.0, 0.4, 50.0, 6.2, 0.0, 100.0, null, null]
     }
   },
   // RCM — Supply Analytics Manutenção > Saudabilidade RCM > RCM Aderência (Unidade F. RIO JANEIRO + UG PACKAGING)
   rcm: {
-    planta:{quant:95.47, qual:82.7, nQuant:3156, nQual:3744},
+    planta:{quant:95.42, qual:82.49, nQuant:3156, nQual:3744},
     linhas:{
       CIP:[100.0,93.3],
       L521:[100.0,100.0],
       L542:[100.0,81.05],
-      L562:[98.98,91.34],
-      L561:[97.87,85.86],
-      L506:[97.49,72.36],
-      L501:[96.33,85.76],
-      L505:[96.09,84.18],
+      L562:[98.98,90.04],
+      L561:[97.87,85.26],
+      L506:[97.21,70.56],
+      L501:[96.33,86.46],
       L543:[96.08,89.92],
-      L503:[95.77,75.08],
-      L541:[95.5,81.93],
-      L512:[91.63,81.06],
-      L514:[91.51,79.07],
-      L511:[91.48,81.99]
+      L503:[95.79,74.53],
+      L505:[95.7,83.5],
+      L541:[95.51,81.73],
+      L512:[91.65,81.74],
+      L511:[91.53,82.55],
+      L514:[91.51,79.07]
     }
   },
   // Erros críticos — Saudabilidade Planos (F. RIO JANEIRO + UG PACKAGING). [planos que funcionam, planos com erro crítico]
   ec: {
-    planta:{total:15011, comErro:33, pct:0.22},
-    linhas:{ L501:[1393,0], L541:[1384,0], L503:[1350,0], L506:[1315,0], L505:[1219,0], L512:[1054,0], L542:[1029,0], L561:[1015,0], L562:[889,0], L514:[886,0], L511:[841,0], L543:[687,11], L527:[533,0], L521:[506,0], L528:[454,0] },
-    naoInformado:[687,11],
-    obs:"11 dos 33 estão na L543 (subárea NÃO INFORMADO no BI)."
+    planta:{total:15011, comErro:5, pct:0.03},
+    linhas:{ L501:[1393,0], L541:[1384,0], L503:[1350,0], L506:[1315,0], L505:[1219,0], L512:[1054,0], L542:[1029,0], L561:[1015,0], L562:[889,0], L514:[886,0], L511:[841,0], L543:[693,5], L527:[533,0], L521:[506,0], L528:[454,0] },
+    naoInformado:[693,5],
+    obs:"5 dos 5 estão na L543 (subárea NÃO INFORMADO no BI)."
   },
   // OH — Visibilidade Overhaul 2026 > Farol Execução (Packaging NR)
   oh: {
@@ -260,25 +260,25 @@ const DATA = {
              L541:100, L542:100, L561:100, L562:100 },
     pendente:""
   },
-  // Lubrificação — Confiabilidade SAZ > Dash Lubrificação > Requisitos Mínimos (NR, nov/26)
+  // Lubrificação — Confiabilidade SAZ > Dash Lubrificação > Requisitos Mínimos (NR, dez/26)
   lub: {
     pontos:80,
     itens:[
       {n:"Existe dono para sala", v:"SIM", ok:true, g:"Estratégia"},
       {n:"% Saúde SmartCheck", v:"92,5%", ok:true, g:"Estratégia"},
-      {n:"Aderência RCM referência ≥90%", v:"96,5%", ok:true, g:"Estratégia"},
-      {n:"Saúde planos lubrificação ≥90%", v:"97,0%", ok:true, g:"Estratégia"},
+      {n:"Aderência RCM referência ≥90%", v:"100,0%", ok:true, g:"Estratégia"},
+      {n:"Saúde planos lubrificação ≥90%", v:"100,0%", ok:true, g:"Estratégia"},
       {n:"Taxa coleta óleo ≥90%", v:"100,0%", ok:true, g:"Execução"},
-      {n:"Exec. planos SAP ≥90%", v:"90,4%", ok:true, g:"Execução"},
-      {n:"Exec. lubrificação SmartCheck ≥90%", v:"91,9%", ok:true, g:"Execução"},
+      {n:"Exec. planos SAP ≥90%", v:"14,4%", ok:false, g:"Execução"},
+      {n:"Exec. lubrificação SmartCheck ≥90%", v:"100,0%", ok:true, g:"Execução"},
       {n:"% Exec. RDP óleo ≥90%", v:"100,0%", ok:true, g:"Execução"},
-      {n:"Taxa falha óleo ≤12%", v:"15,6%", ok:false, g:"Resultado"},
-      {n:"Taxa recorrência ≤10%", v:"50,0%", ok:false, g:"Resultado"}
+      {n:"Taxa falha óleo ≤12%", v:"15,0%", ok:false, g:"Resultado"},
+      {n:"Taxa recorrência ≤10%", v:"0,0%", ok:true, g:"Resultado"}
     ]
   },
-  // Lubrificação por linha (nov/26) — 10 critérios. Ordem: dono sala, % saúde SmartCheck, aderência RCM (H302, quant.),
-  // saúde planos (H302), taxa coleta óleo (=coletas preditivas da saúde do planejamento), exec. planos SAP (P3M H302 nov/26),
-  // exec. lubrificação SmartCheck (nov/26, ponderado por atividades), % exec RDP óleo (= RDP da saúde do planejamento),
+  // Lubrificação por linha (dez/26) — 10 critérios. Ordem: dono sala, % saúde SmartCheck, aderência RCM (H302, quant.),
+  // saúde planos (H302), taxa coleta óleo (=coletas preditivas da saúde do planejamento), exec. planos SAP (P3M H302 dez/26),
+  // exec. lubrificação SmartCheck (dez/26, ponderado por atividades), % exec RDP óleo (= RDP da saúde do planejamento),
   // taxa de falha óleo e recorrência (valor da planta NR para todas as linhas)
   lubL: {
     cols:[
@@ -293,24 +293,24 @@ const DATA = {
       {k:"fal",  n:"Taxa falha óleo (planta)",            op:"<=", m:12, u:"%", g:"Resultado"},
       {k:"rec",  n:"Taxa recorrência (planta)",           op:"<=", m:10, u:"%", g:"Resultado"}
     ],
-    planta:[1, 92.5, 96.5, 97.0, 100.0, 90.4, 91.9, 100.0, 15.6, 50.0],
+    planta:[1, 92.5, 100.0, 100.0, 100.0, 14.4, 100.0, 100.0, 15.0, 0.0],
   linhas:{
-      L501:[1, 97.85, 88.24, 98.77, 90.0, 100.0, 99.05, 100.0, 30.0, 0.0],
-      L503:[1, 92.7, 100.0, 96.73, 98.4, 11.76, 82.0, 100.0, 10.61, 0.0],
-      L505:[1, 96.1, 100.0, 99.63, 96.2, 100.0, 86.0, 100.0, 22.73, 0.0],
-      L506:[1, 94.0, 100.0, 92.18, 100.0, 95.24, 97.0, null, 14.47, 0.0],
-      L511:[1, 92.9, 100.0, 98.08, 100.0, 100.0, 100.0, 100.0, 16.95, 0.0],
-      L512:[1, 92.3, 100.0, 94.95, 94.2, 100.0, 92.0, 100.0, 8.33, 0.0],
-      L514:[1, 99.55, 100.0, 94.22, 100.0, 100.0, 95.83, null, 1.56, 0.0],
-      L521:[1, 85.8, 100.0, 100.0, 100.0, 100.0, 86.0, 100.0, 20.83, 0.0],
-      L527:[1, 93.8, null, 100.0, 100.0, 100.0, 100.0, 100.0, 12.68, 100.0],
-      L528:[1, 98.9, null, 90.48, null, 100.0, 100.0, null, null, 0.0],
-      L541:[1, 93.35, 94.74, 98.04, 97.9, 100.0, 96.05, 100.0, 35.71, 0.0],
-      L542:[1, 92.9, 100.0, 98.35, 98.3, 100.0, 100.0, 100.0, 30.14, 60.0],
-      L543:[1, 68.9, 98.04, 100.0, null, null, 90.0, null, null, 0.0],
-      L561:[1, 96.2, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 6.45, 0.0],
-      L562:[1, 98.0, 100.0, 100.0, 100.0, 100.0, 98.0, null, 5.0, 0.0],
-      CIP:[1, 100.0, 100.0, 50.0, null, null, 100.0, null, null, 0.0]
+      L501:[1, 97.85, 88.24, 98.77, 90.0, 36.67, 100.0, null, 21.28, 0.0],
+      L503:[1, 92.7, 100.0, 96.73, 98.4, 2.94, 100.0, 0.0, 9.57, 0.0],
+      L505:[1, 96.1, 100.0, 99.63, 96.2, 52.0, 100.0, 100.0, 23.64, 0.0],
+      L506:[1, 94.0, 100.0, 92.18, 100.0, 6.25, 100.0, null, 17.02, 0.0],
+      L511:[1, 92.9, 100.0, 98.08, 100.0, 0.0, 100.0, null, 17.91, 0.0],
+      L512:[1, 92.3, 100.0, 94.95, 100.0, 0.0, 100.0, 0.0, null, 0.0],
+      L514:[1, 99.55, 100.0, 94.22, 100.0, 31.25, 100.0, null, null, 0.0],
+      L521:[1, 85.8, 100.0, 100.0, 100.0, 0.0, null, null, 20.0, 0.0],
+      L527:[1, 93.8, null, 100.0, 100.0, 15.38, null, 0.0, 23.36, 0.0],
+      L528:[1, 98.9, null, 90.48, null, 46.67, 100.0, null, null, 0.0],
+      L541:[1, 93.35, 94.74, 98.04, 100.0, 8.7, 100.0, 0.0, 28.74, 0.0],
+      L542:[1, 92.9, 100.0, 98.35, 98.3, 5.88, 100.0, 0.0, 25.0, 0.0],
+      L543:[1, 68.9, 98.04, 100.0, null, null, 100.0, null, null, 0.0],
+      L561:[1, 96.2, 100.0, 100.0, 100.0, 0.0, 100.0, 50.0, null, 0.0],
+      L562:[1, 98.0, 100.0, 100.0, 100.0, 8.33, 100.0, 0.0, null, 0.0],
+      CIP:[1, 100.0, 100.0, 100.0, null, null, null, null, null, 0.0]
     },
     biNR:70
   },
@@ -368,11 +368,11 @@ const spNearest = DATA.sp.cols.map((c,i)=>({c,v:DATA.sp.planta[i]})).filter(x=>x
   .map(x=>({...x,dist: Math.abs(x.v-x.c.m)/ (x.c.op==="<="? x.c.m : x.c.m)})).sort((a,b)=>a.dist-b.dist);
 
 const COMP = [
-  {id:"sp", per:"nov/26", t:"Saúde do planejamento", v:`${spP.pts}<small> pts</small>`, meta:`meta ≥ ${METAS.sp[P]} pts`, ok: spP.pts>=METAS.sp[P],
+  {id:"sp", per:"dez/26", t:"Saúde do planejamento", v:`${spP.pts}<small> pts</small>`, meta:`meta ≥ ${METAS.sp[P]} pts`, ok: spP.pts>=METAS.sp[P],
    bar: barHTML(spP.pts,METAS.sp[P],100,spP.pts>=METAS.sp[P]),
    gap: spP.need? `Faltam <b>${spP.need} indicadores verdes</b>. Mais perto: ${spNearest.slice(0,2).map(x=>`${x.c.n} (${fmt(x.v)}${x.c.u} vs ${x.c.op==='>='?'≥':'≤'}${x.c.m}${x.c.u})`).join('; ')}.` : 'No alvo.',
    src:"sp"},
-  {id:"lub", per:"nov/26", t:"Saúde da lubrificação", v:`${lubP.pts}<small> pts</small>`, meta:`meta ≥ ${METAS.lub[P]} pts`, ok: lubOk,
+  {id:"lub", per:"dez/26", t:"Saúde da lubrificação", v:`${lubP.pts}<small> pts</small>`, meta:`meta ≥ ${METAS.lub[P]} pts`, ok: lubOk,
    bar: barHTML(lubP.pts,METAS.lub[P],100,lubOk),
    gap: (lubNeed? `Faltam <b>${lubNeed} critérios</b>. Abertos: ${lubFail.map(x=>`${x.c.n} (${lubTxt(x.v,x.c)})`).join('; ')}.` : 'No alvo.'), src:"lub"},
   {id:"rcm", per:`posição ${DATA.refRcm}`, t:"Aplicação planos referência", v:`<span class="v2" style="color:${r.quant>=METAS.rcmQuant[P]?'var(--good-ink)':'var(--crit-ink)'}">${fmt(r.quant)}%</span><small> quant.</small> <span class="v2" style="color:${r.qual>=METAS.rcmQual[P]?'var(--good-ink)':'var(--crit-ink)'}">${fmt(r.qual)}%</span><small> qual.</small>`, meta:`quantitativo ≥ ${METAS.rcmQuant[P]}% e qualitativo ≥ ${METAS.rcmQual[P]}%`,
@@ -526,7 +526,7 @@ document.getElementById('rules').innerHTML = `<thead><tr><th class="l">Compromis
 <tr><td class="l">Saúde da lubrificação</td><td class="l" style="white-space:normal">10 critérios × 10 pts se atingir o mínimo</td><td>≥ 80</td><td>≥ 90</td><td class="l">ZBS-503752</td></tr>
 <tr><td class="l">Saúde do planejamento</td><td class="l" style="white-space:normal">Indicadores verdes ÷ indicadores aplicáveis × 100</td><td>≥ 70</td><td>≥ 80</td><td class="l">ZBS-503280</td></tr>
 </tbody>`;
-const _foot = `Fontes: Power BI Confiabilidade SAZ (Saúde do Planejamento, Dash Lubrificação, Visibilidade Overhaul 2026) e Supply Analytics Manutenção (Saudabilidade Planos, RCM Aderência). Dados atualizados no BI em ${DATA.ref}. Visão geral filtrada em Unidade F. RIO JANEIRO + UG PACKAGING (RCM, erros críticos, OH, saúde do planejamento). Saúde da lubrificação recalculada por linha a partir dos BIs de SmartCheck, RCM, Saudabilidade, P3M e Saúde do Planejamento (nov/26). Contagens de erro crítico por linha exatas (tabela do BI).`;
+const _foot = `Fontes: Power BI Confiabilidade SAZ (Saúde do Planejamento, Dash Lubrificação, Visibilidade Overhaul 2026) e Supply Analytics Manutenção (Saudabilidade Planos, RCM Aderência). Dados atualizados no BI em ${DATA.ref}. Visão geral filtrada em Unidade F. RIO JANEIRO + UG PACKAGING (RCM, erros críticos, OH, saúde do planejamento). Saúde da lubrificação recalculada por linha a partir dos BIs de SmartCheck, RCM, Saudabilidade, P3M e Saúde do Planejamento (dez/26). Contagens de erro crítico por linha exatas (tabela do BI).`;
 
 // ----- Tema
 (function(){const r=document.documentElement; try{const t=localStorage.getItem('theme'); if(t) r.dataset.theme=t;}catch(e){}
