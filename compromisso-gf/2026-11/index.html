@@ -183,7 +183,7 @@ footer{margin-top:32px;font-size:12px;color:var(--ink3)}
    DADOS — atualizar este bloco a cada rodada de coleta
    ============================================================ */
 const DATA = {
-  ref: "07/12/2026", refRcm: "07/12",
+  ref: "07/12/2026", refRcm: "08/12",
   periodo: "H2",
   linhas: {
     // grupo: Retornáveis / One Way / Outras
@@ -228,30 +228,30 @@ const DATA = {
   },
   // RCM — Supply Analytics Manutenção > Saudabilidade RCM > RCM Aderência (Unidade F. RIO JANEIRO + UG PACKAGING)
   rcm: {
-    planta:{quant:95.47, qual:82.7, nQuant:3156, nQual:3744},
+    planta:{quant:95.42, qual:82.49, nQuant:3156, nQual:3744},
     linhas:{
       CIP:[100.0,93.3],
       L521:[100.0,100.0],
       L542:[100.0,81.05],
-      L562:[98.98,91.34],
-      L561:[97.87,85.86],
-      L506:[97.49,72.36],
-      L501:[96.33,85.76],
-      L505:[96.09,84.18],
+      L562:[98.98,90.04],
+      L561:[97.87,85.26],
+      L506:[97.21,70.56],
+      L501:[96.33,86.46],
       L543:[96.08,89.92],
-      L503:[95.77,75.08],
-      L541:[95.5,81.93],
-      L512:[91.63,81.06],
-      L514:[91.51,79.07],
-      L511:[91.48,81.99]
+      L503:[95.79,74.53],
+      L505:[95.7,83.5],
+      L541:[95.51,81.73],
+      L512:[91.65,81.74],
+      L511:[91.53,82.55],
+      L514:[91.51,79.07]
     }
   },
   // Erros críticos — Saudabilidade Planos (F. RIO JANEIRO + UG PACKAGING). [planos que funcionam, planos com erro crítico]
   ec: {
-    planta:{total:15011, comErro:33, pct:0.22},
-    linhas:{ L501:[1393,0], L541:[1384,0], L503:[1350,0], L506:[1315,0], L505:[1219,0], L512:[1054,0], L542:[1029,0], L561:[1015,0], L562:[889,0], L514:[886,0], L511:[841,0], L543:[687,11], L527:[533,0], L521:[506,0], L528:[454,0] },
-    naoInformado:[687,11],
-    obs:"11 dos 33 estão na L543 (subárea NÃO INFORMADO no BI)."
+    planta:{total:15011, comErro:5, pct:0.03},
+    linhas:{ L501:[1393,0], L541:[1384,0], L503:[1350,0], L506:[1315,0], L505:[1219,0], L512:[1054,0], L542:[1029,0], L561:[1015,0], L562:[889,0], L514:[886,0], L511:[841,0], L543:[693,5], L527:[533,0], L521:[506,0], L528:[454,0] },
+    naoInformado:[693,5],
+    obs:"5 dos 5 estão na L543 (subárea NÃO INFORMADO no BI)."
   },
   // OH — Visibilidade Overhaul 2026 > Farol Execução (Packaging NR)
   oh: {
@@ -266,7 +266,7 @@ const DATA = {
     itens:[
       {n:"Existe dono para sala", v:"SIM", ok:true, g:"Estratégia"},
       {n:"% Saúde SmartCheck", v:"92,5%", ok:true, g:"Estratégia"},
-      {n:"Aderência RCM referência ≥90%", v:"96,5%", ok:true, g:"Estratégia"},
+      {n:"Aderência RCM referência ≥90%", v:"98,1%", ok:true, g:"Estratégia"},
       {n:"Saúde planos lubrificação ≥90%", v:"97,0%", ok:true, g:"Estratégia"},
       {n:"Taxa coleta óleo ≥90%", v:"100,0%", ok:true, g:"Execução"},
       {n:"Exec. planos SAP ≥90%", v:"90,4%", ok:true, g:"Execução"},
@@ -293,7 +293,7 @@ const DATA = {
       {k:"fal",  n:"Taxa falha óleo (planta)",            op:"<=", m:12, u:"%", g:"Resultado"},
       {k:"rec",  n:"Taxa recorrência (planta)",           op:"<=", m:10, u:"%", g:"Resultado"}
     ],
-    planta:[1, 92.5, 96.5, 97.0, 100.0, 90.4, 91.9, 100.0, 15.6, 50.0],
+    planta:[1, 92.5, 98.1, 97.0, 100.0, 90.4, 91.9, 100.0, 15.6, 50.0],
   linhas:{
       L501:[1, 97.85, 88.24, 98.77, 90.0, 100.0, 99.05, 100.0, 30.0, 0.0],
       L503:[1, 92.7, 100.0, 96.73, 98.4, 11.76, 82.0, 100.0, 10.61, 0.0],
